@@ -57,6 +57,26 @@ Gitがまだ入っていない人は、[Homebrew](https://brew.sh/ja/)を使っ�
 $ brew install git
 ```
 
+## Githun CLIのインストール
+
+### Windows
+
+- Scoopをインストールしていない人は、[Scoop](Installation_Scoop)をインストールします。
+- 下記コマンドを実行し、ScoopからGitHub CLIを入れる
+```
+$ scoop install gh
+```
+
+### mac
+
+パッケージマネージャの「Homebrew」経由でインストールします。
+
+- Homebrewをインストールしていない人は、[Homebrew](Installation_Homebrew)をインストールします。
+- 下記コマンドを実行し、HomebrewからGitHub CLIを入れる
+```
+$ brew install gh	
+```
+
 ## VSCodeのインストール
 
 プログラムや記事の作成に使用するエディタとしてVisual Studio Code(VSCode)をインストールします。
@@ -101,7 +121,7 @@ $ brew install sass/sass/sass
 ### Windows
 
 - Scoopをインストールしていない人は、[Scoop](Installation_Scoop)をインストールします。
-- 下記コマンドを実行し、HomebrewからHugoを入れる
+- 下記コマンドを実行し、ScoopからHugoを入れる
 ```
 $ scoop install hugo-extended
 ```
