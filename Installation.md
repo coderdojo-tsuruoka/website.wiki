@@ -59,6 +59,9 @@ $ brew install git
 
 ## Githun CLIのインストール
 
+GitHubに作成したプログラムを登録する際の認証等に使用します。 - [公式サイト](https://cli.github.com/)
+
+
 ### Windows
 
 - Scoopをインストールしていない人は、[Scoop](Installation_Scoop)をインストールします。
