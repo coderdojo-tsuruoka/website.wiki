@@ -57,7 +57,7 @@ Gitがまだ入っていない人は、[Homebrew](https://brew.sh/ja/)を使っ�
 $ brew install git
 ```
 
-## Githun CLIのインストール
+## Github CLIのインストール
 
 GitHubに作成したプログラムを登録する際の認証等に使用します。 - [公式サイト](https://cli.github.com/)
 
